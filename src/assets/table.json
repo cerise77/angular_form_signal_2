@@ -1,0 +1,15 @@
+[
+    { 
+        "id": 1, 
+        "name": "Learn Angular Signals", 
+        "completed": false },
+    { 
+        "id": 2, 
+        "name": "Make coffee", 
+        "completed": false },
+    { 
+         "id": 3, 
+         "name": "Write an example", 
+         "completed": false 
+    }
+  ]

@@ -1,0 +1,57 @@
+.container { 
+    max-width: 600px; 
+    margin: 2rem auto; 
+    padding: 1rem; 
+    font-family: sans-serif; 
+}
+.add-section, .filter-section { 
+    margin-bottom: 1rem; 
+    display: flex; 
+    gap: 0.5rem; 
+}
+.input { 
+    padding: 0.5rem; 
+    flex: 1; 
+    border: 1px solid #ccc; 
+    border-radius: 4px; 
+}
+button { 
+    padding: 0.5rem 1rem; 
+    background: #007bff; 
+    color: white; 
+    border: none; 
+    border-radius: 4px; 
+    cursor: pointer; 
+}
+button:disabled { 
+    background: #ccc; 
+    cursor: not-allowed; 
+}
+.stats { 
+    margin: 1rem 0; 
+    font-size: 0.9rem; 
+    color: #555; 
+}
+.item-list { 
+    list-style: none; 
+    padding: 0; 
+    margin: 0; 
+}
+.item { 
+    display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem; 
+    border-bottom: 1px solid #eee; 
+}
+.item.completed span { 
+    text-decoration: line-through; 
+    color: #888; 
+}
+.delete-btn { 
+    margin-left: auto; 
+    background: #dc3545; 
+    padding: 0.25rem 0.5rem; 
+    font-size: 1.2rem; 
+}
+.clear-btn { 
+    margin-top: 1rem; 
+    background: #6c757d; 
+}
